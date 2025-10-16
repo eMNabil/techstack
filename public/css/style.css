@@ -1,0 +1,112 @@
+
+body {
+    font-family: sans-serif;
+    background-color: #f7fafc;
+    color: #2d3748;
+    padding: 2rem;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 1.875rem; 
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+table {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+thead {
+    background-color: #edf2f7;
+}
+
+tr:hover {
+    background-color: #f7fafc;
+}
+
+a {
+    color: #4299e1;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    display: inline-block;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.btn-add {
+    background-color: #42e172; 
+}
+
+.btn-add:hover {
+    background-color: #2bb041;
+}
+
+.action-edit {
+    color: #48bb78; 
+    margin-right: 0.5rem;
+}
+
+.action-delete {
+    background: none;
+    border: none;
+    color: #f56565; 
+    cursor: pointer;
+    padding: 0;
+    font-size: inherit;
+    font-family: inherit;
+}
+
+.action-delete:hover {
+    text-decoration: underline;
+}
+
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 0.25rem;
+}
+
+.btn-update {
+    background-color: #48bb78; /* hijau */
+}
+
+.btn-update:hover {
+    background-color: #38a169;
+}
